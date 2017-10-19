@@ -1,1 +1,17 @@
-a
+# Introduce peer-to-peer ride-sharing
+
+Anyone with a vehicle and driving licence could become an Uber driver, as it happens in the US and many countries in Europe.
+
+
+
+Uber currently attempting to set the agenda, in line with its grand global narrative of tackling congestion by taking cars off the road. The case it made was that underutilised assets, private cars, for example, could be used at least twice a day, resulting in fewer cars on the road, while there would also be an increase in supply
+
+
+
+Challenges:-
+
+1) There is a fear that private vehicles turning into cabs would affect employment. “One of the reasons why the app-based cab industry came into existence, was because of the employment promise. Allowing private vehicles would only dilute its effect.
+
+
+
+2) It would make it difficult for local authorities. “Allowing this would essentially change the definition of a commercial vehicle, which will be very confusing, going forward.”
