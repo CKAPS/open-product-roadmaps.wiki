@@ -10,3 +10,8 @@
 * Gated Communities 
 * Public Parks - In Bangalore - Cubbon Park, Lal Bagh types
 * Resorts 
+
+## Challenges 
+* No dedicated bike lanes
+* General lack of space/over crowded places
+* Pollution Levels
