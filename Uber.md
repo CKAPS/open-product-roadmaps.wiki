@@ -9,6 +9,17 @@
 
 ---
 
+# Real-Time ID Check
+
+## Why 
+
+Safety and security form the essence of reliability. An important part of safety is verifying that the driver-partner who is picking up riders is the same person who underwent Uber’s screening process. 
+
+## what 
+
+Solution that ensures the right person is behind the wheel.
+
+
 # Introduce peer-to-peer ride-sharing
 
 Anyone with a vehicle and driving licence could become an Uber driver, as it happens in the US and many countries in Europe.
