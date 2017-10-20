@@ -1,7 +1,9 @@
 # Growth Levers
 
 ## City-by-City Expansion(Local and Customized)
-
+## Potential Growth - Story
+## Controversy and Press
+## Low Risk Trials
 
 
 ---
