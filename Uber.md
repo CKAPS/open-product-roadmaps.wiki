@@ -43,3 +43,10 @@ Challenges:-
 # UberPLAY - Luxury-Entertainment On-The-Go
 
 [Concept](https://www.uber.com/en-IN/blog/pune/uberplay2016/)
+
+# Launch - India
+
+Considerations
+* Language 
+* Setting Fares 
+* Ways to accept payments
