@@ -15,3 +15,9 @@ Challenges:-
 
 
 2) It would make it difficult for local authorities. “Allowing this would essentially change the definition of a commercial vehicle, which will be very confusing, going forward.”
+
+
+
+# UberPLAY - Luxury-Entertainment On-The-Go
+
+[Concept](https://www.uber.com/en-IN/blog/pune/uberplay2016/)
