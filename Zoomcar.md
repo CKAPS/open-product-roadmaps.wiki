@@ -8,5 +8,5 @@
 ### Places where they can be deployed
 * Tech Parks 
 * Gated Communities 
-* Public Parks
+* Public Parks - In Bangalore - Cubbon Park, Lal Bagh types
 * Resorts 
