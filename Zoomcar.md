@@ -2,4 +2,5 @@
 
 ## Why 
 
-Market gap for trips shorter than 5 kms, the belief is that cycle is best positioned to serve these cases.
+* Market gap for trips shorter than 5 kms, the belief is that cycle is best positioned to serve these cases.
+* Works in china.
