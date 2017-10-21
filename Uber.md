@@ -1,3 +1,9 @@
+# Strengths 
+
+* 
+
+
+
 # Growth Levers
 
 ## City-by-City Expansion(Local and Customized)
