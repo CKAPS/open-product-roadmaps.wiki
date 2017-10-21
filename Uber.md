@@ -26,6 +26,13 @@ Safety and security form the essence of reliability. An important part of safety
 Solution that ensures the right person is behind the wheel.
 
 
+# Uber Central 
+
+## what 
+
+One-to-many enterprise solution, a dashboard, which allows businesses to order multiple cars and manage rides for their customers and clients.
+
+
 # Introduce peer-to-peer ride-sharing
 
 Anyone with a vehicle and driving licence could become an Uber driver, as it happens in the US and many countries in Europe.
