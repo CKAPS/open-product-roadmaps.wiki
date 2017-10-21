@@ -25,6 +25,16 @@ Safety and security form the essence of reliability. An important part of safety
 
 Solution that ensures the right person is behind the wheel.
 
+# UberHire
+
+## what 
+
+It is a time-based Uber that’s available on-demand, to let you explore and travel around cities knowing that your Uber will wait for you. 
+
+### Scenarios it is perfect for 
+* Travellers exploring a new city
+* Senior citizens who need to make trips punctuated with multiple stop overs
+* For business travellers who have multiple meetings 
 
 # Uber Central 
 
