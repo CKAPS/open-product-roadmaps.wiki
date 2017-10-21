@@ -15,6 +15,16 @@
 
 ---
 
+# Fleet-management service
+
+## What 
+
+App that lets operators (or fleet owners) track all their cabs on a single dashboard, including trips and payments on a real-time basis. The app also offers operators a chance to dissect their earnings on a daily, monthly and quarterly basis.
+
+## Why
+
+Thesis - 30% of the cars in a city, typically belong to operators 
+
 # Real-Time ID Check
 
 ## Why 
