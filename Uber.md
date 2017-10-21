@@ -44,6 +44,17 @@ Challenges:-
 
 [Concept](https://www.uber.com/en-IN/blog/pune/uberplay2016/)
 
+
+
+# Uberauto
+
+## Why 
+* Get access to new users who feel they can’t afford cabs. And upgrade them in time.
+* Get existing users to try this option for short rides, leaving the cabs for longer rides during peak hours, which makes Uber more money.
+* Get volumes and push the x million rides a day to x+y million 
+* Get access to supply without a lot of investment.
+
+
 # Launch - India
 
 Considerations
