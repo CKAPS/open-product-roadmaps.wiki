@@ -25,7 +25,7 @@ App that lets operators (or fleet owners) track all their cabs on a single dashb
 
 Thesis - 30% of the cars in a city, typically belong to operators 
 
-# Request a ride with multiple stops
+# Request a ride with multiple stops/multi-destination
 
 ## what 
 Users can enter multiple destinations while booking a ride. Uber recommends that each stop should be limited to less than 3 minutes.
