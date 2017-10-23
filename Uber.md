@@ -1,9 +1,5 @@
 # Strengths 
 
-* 
-
-
-
 # Growth Levers
 
 ## City-by-City Expansion(Local and Customized)
@@ -11,10 +7,7 @@
 ## Controversy and Press
 ## Low Risk Trials
 ## Flawless Execution
-
-
 ---
-
 # Fleet-management service
 
 ## What 
