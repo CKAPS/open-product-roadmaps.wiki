@@ -27,7 +27,7 @@ Thesis - 30% of the cars in a city, typically belong to operators
 
 # Request a ride with multiple stops/multi-destination
 
-## what 
+## What 
 Users can enter multiple destinations while booking a ride. Uber recommends that each stop should be limited to less than 3 minutes.
 
 ## Why
@@ -51,6 +51,20 @@ Remember to keep each stop under 3 minutes. Fares are subject to change.
 You may split your fare, but it will be for the entire ride, not split by the cost to each stop. 
 
 Note: This feature is not available on uberPOOL rides.
+
+
+# In-App Chat
+
+## What
+Using this feature, the driver and the rider can communicate with each other using chat. 
+In-app chat comes with support for local languages, and also lets you know when the messages have been delivered and read.
+
+## Why
+This can be useful in case there is any difficulty in the pickup.
+This feature should come in handy when you cannot take your driver’s call, allowing you to be discreet while still helping your driver identify your location.
+
+## How
+To use in-app chat, you will have to tap on the driver profile and select Contact. You will be presented with two options – Call and Chat. Tap on chat and then enter your message. 
 
 
 # Real-Time ID Check
