@@ -25,6 +25,31 @@ App that lets operators (or fleet owners) track all their cabs on a single dashb
 
 Thesis - 30% of the cars in a city, typically belong to operators 
 
+# Request a ride with multiple stops
+
+## what 
+
+## Why
+
+## How 
+
+You can request that your driver make more than one stop within the app. Here is how:
+
+1. Open the Uber app and tap the "Where To?" box
+2. Tap the "+" to the right of the box
+3. Tap "Add a Stop" to add your first destination
+4. Tap "Add a Stop" if you wish to add a second stop
+Note: You can only add 2 extra stops 
+5. Tap "Save" 
+
+Stops will be made in the order they are added. To remove one of your destinations, tap the "X." 
+
+Remember to keep each stop under 3 minutes. Fares are subject to change.
+You may split your fare, but it will be for the entire ride, not split by the cost to each stop. 
+
+Note: This feature is not available on uberPOOL rides.
+
+
 # Real-Time ID Check
 
 ## Why 
