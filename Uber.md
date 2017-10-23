@@ -28,9 +28,11 @@ Thesis - 30% of the cars in a city, typically belong to operators
 # Request a ride with multiple stops
 
 ## what 
-
+Users can enter multiple destinations while booking a ride. Uber recommends that each stop should be limited to less than 3 minutes.
 
 ## Why
+* Addresses an issue that is often faced by riders. Instead of having to negotiate a route with the driver, they can now enter multiple destinations while booking a ride.
+* Useful addition since Uber drivers now try to strictly follow the route on their devices. This policy has been in place since Uber decided to reveal the payable prices up front, instead of having a dynamic pricing policy. Now, with the addition of multiple destinations, drivers will be able to take the shortest route while riders can visit multiple destinations. This reduces the friction between both the parties.
 
 ## How 
 
