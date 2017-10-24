@@ -3,7 +3,9 @@
 ## What 
 Bicycle-sharing product/service from Zoomcar 
 
-## Why 
+
+## Hypothesis
+For trips shorter than 5 kms, people would prefer taking a cycle.
 
 * Market gap for trips shorter than 5 kms, the belief is that cycle is best positioned to serve these cases
 * Works in china
