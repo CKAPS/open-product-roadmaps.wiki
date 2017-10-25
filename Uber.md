@@ -18,6 +18,17 @@ App that lets operators (or fleet owners) track all their cabs on a single dashb
 
 Thesis - 30% of the cars in a city, typically belong to operators 
 
+# Sticky Driver
+
+## What 
+A Sticky Driver is a feature which helps a riders to connect to the same driver partner again and again whenever he requests a ride. 
+
+## Hypothesis
+People prefer being ridden by familiar driver.
+
+* Saves them from explaining their particular needs to the every driver. 
+
+
 # Request a ride with multiple stops/multi-destination
 
 ## What 
