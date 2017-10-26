@@ -1,3 +1,17 @@
+# Amazon Key
+
+## What
+Service that will allow Amazon couriers to open your front door and put your package safely inside your home.
+
+Cost - For $249.99, Amazon will sell you a bundle that includes a smart lock, the connected camera, and free installation. Once you have the system in place, in-home delivery will begin to appear as an option every time you order something on Amazon. There is no additional charge, and Amazon says the in-home delivery will be available on over 10 million items (anything that isn’t too big and bulky).
+
+The one caveat is that, for now, Amazon only trusts its own delivery team to handle this work. So Amazon Key is only available in 37 cities across the US where Amazon Logistics handles the drop-off. But the company says it hopes to expand the service more widely in the future. It will be interesting to see if it eventually allows third-party delivery companies to handle this sensitive process.
+
+## Challenges 
+
+* Will Prime customers trust Amazon to monitor their homes around the clock, and to know when it’s okay to unlock their doors for a stranger?
+* Will the benefit of having your packages delivered quickly and securely outweigh any concerns about privacy and security customers might have?
+
 # Pickup Points
 
 ## What 
