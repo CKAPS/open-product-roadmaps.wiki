@@ -8,6 +8,17 @@
 ## Low Risk Trials
 ## Flawless Execution
 ---
+# Alexa, ask Uber to book a ride
+
+## What 
+* Alexa, ask Uber to book a ride from Home
+
+###Current Limitations
+* Cash Only 
+* No Destination
+
+
+
 # Fleet-management service
 
 ## What 
