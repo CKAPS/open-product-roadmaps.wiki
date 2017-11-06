@@ -7,7 +7,13 @@
 ## Controversy and Press
 ## Low Risk Trials
 ## Flawless Execution
+
 ## Reduced friction from signup to successful transaction
+
+### What 
+
+### How
+There are many ways to decrease friction, but in particular we should look at this from the perspective of the customer (both buyer/seller) through their journey from signup to transaction:
 
 ---
 # Alexa, ask Uber to book a ride
