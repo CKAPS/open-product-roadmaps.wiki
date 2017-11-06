@@ -15,6 +15,10 @@
 ### How
 There are many ways to decrease friction, but in particular we should look at this from the perspective of the customer (both buyer/seller) through their journey from signup to transaction:
 
+* Reducing friction from signup to first transaction
+* Reducing friction from the transaction to receiving the product/service:
+
+
 ---
 # Alexa, ask Uber to book a ride
 
