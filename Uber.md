@@ -7,6 +7,8 @@
 ## Controversy and Press
 ## Low Risk Trials
 ## Flawless Execution
+## Reduced friction from signup to successful transaction
+
 ---
 # Alexa, ask Uber to book a ride
 
