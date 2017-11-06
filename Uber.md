@@ -18,6 +18,10 @@ There are many ways to decrease friction, but in particular we should look at th
 * Reducing friction from signup to first transaction
 * Reducing friction from the transaction to receiving the product/service:
 
+## Grow supply + demand stickiness
+
+
+
 
 ---
 # Alexa, ask Uber to book a ride
